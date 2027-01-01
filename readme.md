@@ -102,8 +102,8 @@ Desenvolvimento mobile com React Native + Expo e integração com APIs REST. Atu
 
 | | Programa | Instituição | Período |
 |:---:|---|---|---|
-| ☁️ | Formação em AWS | Escola da Nuvem | 2026 - Em andamento |
-| 🤖 | AI FOR TECH - G10 (IA Generativa, RAG, Agentes) | Oracle + Alura | Jun/2026 - Npv/2026 |
+| ☁️ | Formação em AWS | Escola da Nuvem | jun/2026 - Nov/2026 |
+| 🤖 | AI FOR TECH - G10 (IA Generativa, RAG, Agentes) | Oracle + Alura | Jun/2026 - N0v/2026 |
 | 📘 | Oracle Next Education - G9 (Backend Java) | Oracle + Alura | Jun/2025 - Ago/2026 |
 | 🎓 | Análise e Desenvolvimento de Sistemas | Unifacimp Wyden | Mar/2023 - Dez/2025 |
 | 🔧 | Técnico em Redes de Computadores | IFTO - Campus Araguatins | 2019 - 2022 |
